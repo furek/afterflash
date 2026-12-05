@@ -1,6 +1,6 @@
 # Afterflash
 
-Rebuilding the Flash game sites I made as a kid. Open source.
+Rebuilding the Flash game sites I made as a kid. Open source. Built with [Claude](https://claude.ai).
 
 ## Why
 
